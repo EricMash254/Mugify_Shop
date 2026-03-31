@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Manage Templates</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="admin_dashboard.html" class="nav-link"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="admin_orders.html" class="nav-link"><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="admin_designs.html" class="nav-link"><i class='bx bx-brush'></i> Designs</a>
+                <a href="admin_customers.html" class="nav-link"><i class='bx bx-group'></i> Customers</a>
+                <a href="admin_templates.html" class="nav-link active"><i class='bx bx-layout'></i> Templates</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+        <header class="page-header">
+            <div class="header-text">
+                <h1>Store Templates</h1>
+                <p>Upload and manage pre-set designs for your customers.</p>
+            </div>
+            <button class="btn-primary" onclick="openModal()"><i class='bx bx-plus'></i> Add New Template</button>
+        </header>
+
+        <div class="order-filters">
+            <button class="filter-tab active">All</button>
+            <button class="filter-tab">Birthday</button>
+            <button class="filter-tab">Wedding</button>
+            <button class="filter-tab">Corporate</button>
+            <button class="filter-tab">Love</button>
+        </div>
+
+        <div class="design-gallery-grid">
+            <div class="design-item-card">
+                <div class="design-preview">
+                    <img src="../assets/images/templates/bday-template.jpg" alt="Template">
+                    <div class="design-overlay-btns">
+                        <a href="#" class="round-btn" title="Edit"><i class='bx bx-edit-alt'></i></a>
+                        <a href="#" class="round-btn" title="Delete"><i class='bx bx-trash'></i></a>
+                    </div>
+                </div>
+                <div class="design-info">
+                    <strong>Birthday Sparkle</strong>
+                    <p>Category: Birthday</p>
+                    <span class="design-tag">ACTIVE</span>
+                </div>
+            </div>
+
+            <div class="design-item-card">
+                <div class="design-preview">
+                    <img src="../assets/images/templates/love-template.jpg" alt="Template">
+                    <div class="design-overlay-btns">
+                        <a href="#" class="round-btn"><i class='bx bx-edit-alt'></i></a>
+                        <a href="#" class="round-btn"><i class='bx bx-trash'></i></a>
+                    </div>
+                </div>
+                <div class="design-info">
+                    <strong>Eternal Love</strong>
+                    <p>Category: Love</p>
+                    <span class="design-tag">ACTIVE</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="uploadModal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h2>Upload New Template</h2>
+                <button onclick="closeModal()" class="close-btn"><i class='bx bx-x'></i></button>
+            </div>
+            <form action="upload_template.php" method="POST" enctype="multipart/form-data">
+                <div class="form-group-admin">
+                    <label>Template Name</label>
+                    <input type="text" placeholder="e.g. Christmas 2026" required>
+                </div>
+                <div class="form-group-admin">
+                    <label>Category</label>
+                    <select required>
+                        <option value="birthday">Birthday</option>
+                        <option value="wedding">Wedding</option>
+                        <option value="corporate">Corporate</option>
+                        <option value="love">Love</option>
+                    </select>
+                </div>
+                <div class="form-group-admin">
+                    <label>Upload Image (PNG/JPG)</label>
+                    <input type="file" accept="image/*" required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Publish Template</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+
+        function openModal() {
+            document.getElementById('uploadModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('uploadModal').classList.remove('active');
+        }
+    </script>
+</body>
+</html>

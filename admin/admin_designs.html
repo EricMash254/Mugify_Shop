@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Manage Orders</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="../admin/admin_dashboard.html" class="nav-link"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="../admin/admin_orders.html" class="nav-link "><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="../admin/admin_designs.html" class="nav-link active"><i class='bx bx-brush'></i> Designs</a>
+                <a href="../admin/admin_customers.html" class="nav-link"><i class='bx bx-group'></i> Customers</a>
+                <a href="admin_templates.html" class="nav-link "><i class='bx bx-layout'></i> Templates</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+    <header class="page-header">
+        <div class="header-text">
+            <h1>Design Vault</h1>
+            <p>All custom artworks uploaded by customers, ready for production.</p>
+        </div>
+        <button class="btn-primary"><i class='bx bx-cloud-download'></i> Download All New</button>
+    </header>
+
+    <div class="design-gallery-grid">
+        
+        <div class="design-item-card">
+            <div class="design-preview">
+                <img src="../assets/images/design-sample-1.jpg" alt="User Design">
+                <div class="design-overlay-btns">
+                    <a href="#" class="round-btn" title="Download High Res"><i class='bx bx-download'></i></a>
+                    <a href="admin_order_detail.html" class="round-btn" title="View Order"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <div class="design-info">
+                <strong>Order #MG-9021</strong>
+                <p>Magic Mug • Peter Kamau</p>
+                <span class="design-tag">NEW</span>
+            </div>
+        </div>
+
+        <div class="design-item-card">
+            <div class="design-preview">
+                <img src="../assets/images/design-sample-2.jpg" alt="User Design">
+                <div class="design-overlay-btns">
+                    <a href="#" class="round-btn"><i class='bx bx-download'></i></a>
+                    <a href="#" class="round-btn"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+            <div class="design-info">
+                <strong>Order #MG-9018</strong>
+                <p>Two-Tone • Sarah Wanjiku</p>
+                <span class="design-tag printed">PRINTED</span>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+   <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

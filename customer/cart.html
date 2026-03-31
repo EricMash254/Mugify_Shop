@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify | Custom Mugs</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify</span>
+            </div>
+
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class='bx bx-menu'></i>
+            </label>
+
+            <ul class="nav-links">
+                <label for="check" class="close-menu"><i class='bx bx-x'></i></label>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../customer/shop.html">Shop</a></li>
+                <li><a href="../customer/customize.html">Customize</a></li>
+                <li><a href="../customer/contact.html">Contact</a></li>
+                
+                <div class="mobile-socials">
+                    <p>CONNECT WITH US</p>
+                    <div class="social-box">
+                        <i class='bx bxl-facebook'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-youtube'></i>
+                    </div>
+                </div>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class='bx bx-search'></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="#" class="login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="cart-page">
+    <div class="cart-container">
+        <div class="cart-items-area">
+            <h1>Your Shopping Cart (2)</h1>
+            
+            <div class="cart-items-list">
+                <div class="cart-item">
+                    <img src="../assets/images/Magic Mug.jpg" alt="Product">
+                    <div class="item-details">
+                        <h3>Glossy Magic Reveal Mug</h3>
+                        <p>Size: 11 oz</p>
+                        <div class="item-status">
+                            <span class="status-dot printing"></span> Status: Printing...
+                        </div>
+                    </div>
+                    <div class="item-qty">
+                        <span>Qty: 1</span>
+                    </div>
+                    <div class="item-price">Kes 800</div>
+                    <button class="remove-item"><i class='bx bx-trash'></i></button>
+                </div>
+
+                <div class="cart-item">
+                    <img src="../assets/images/two tone mug.jpg" alt="Product">
+                    <div class="item-details">
+                        <h3>Two-Tone Classic</h3>
+                        <p>Size: 15 oz | Interior: Red</p>
+                        <div class="item-status">
+                            <span class="status-dot pending"></span> Status: Pending Payment
+                        </div>
+                    </div>
+                    <div class="item-qty">
+                        <span>Qty: 2</span>
+                    </div>
+                    <div class="item-price">Kes 550</div>
+                    <button class="remove-item"><i class='bx bx-trash'></i></button>
+                </div>
+            </div>
+        </div>
+
+        <aside class="cart-summary">
+    <div class="summary-card">
+        <h3>Order Summary</h3>
+        
+        <div class="fulfillment-options">
+            <label class="fulfillment-card">
+                <input type="radio" name="fulfillment" value="delivery" checked onclick="updateTotal(5.00)">
+                <div class="f-info">
+                    <i class='bx bx-box'></i>
+                    <span>Delivery</span>
+                </div>
+            </label>
+            <label class="fulfillment-card">
+                <input type="radio" name="fulfillment" value="pickup" onclick="updateTotal(0.00)">
+                <div class="f-info">
+                    <i class='bx bx-store-alt'></i>
+                    <span>Pick Up</span>
+                </div>
+            </label>
+        </div>
+
+        <div class="summary-details">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$52.99</span>
+            </div>
+            <div class="summary-row">
+                <span>Fulfillment Fee</span>
+                <span id="shipping-fee">$5.00</span>
+            </div>
+            <div id="pickup-location-note" style="display:none;">
+                <p class="loc-text"><i class='bx bx-map'></i> Pick up at Central Point (Nairobi CBD)</p>
+            </div>
+            <hr>
+            <div class="summary-row total">
+                <span>Total Amount</span>
+                <span id="final-total">$57.99</span>
+            </div>
+        </div>
+
+        <div class="payment-section">
+            <p class="payment-title"><i class='bx bx-mobile-vibration'></i> Pay with M-Pesa</p>
+            
+            <div class="payment-tabs">
+                <button class="pay-tab active" onclick="switchPay('stk')">STK Push</button>
+                <button class="pay-tab" onclick="switchPay('manual')">Manual Code</button>
+            </div>
+
+            <div id="stk-method" class="pay-method">
+                <input type="text" placeholder="Phone (e.g., 0712...)" class="pay-input">
+                <button class="stk-btn">Request Payment</button>
+            </div>
+
+            <div id="manual-method" class="pay-method" style="display:none;">
+                <p class="pay-instr">Till Number: <strong>123456</strong></p>
+                <p class="pay-instr">Company Name: <strong>Mugify</strong></p>
+                <input type="text" placeholder="M-Pesa Code" class="pay-input">
+                <button class="verify-btn">Verify Payment</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+</main>
+
+
+
+
+    <footer id="main-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-about">
+            <h2 class="footer-logo">Mugify</h2>
+            <p>Committed to excellence, innovation, and delivering meaningful digital experiences worldwide.</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Privacy-Policy</a></li>
+                <li><a href="#">Terms-And-Conditions</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Mugify. All rights reserved.</p>
+    </div>
+</footer>
+ <script src="../assets/js/script.js"></script>
+</body>
+</html>

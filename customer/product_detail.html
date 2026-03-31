@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify | Shop</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify</span>
+            </div>
+
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class='bx bx-menu'></i>
+            </label>
+
+            <ul class="nav-links">
+                <label for="check" class="close-menu"><i class='bx bx-x'></i></label>
+                <li><a href="../index.html" >Home</a></li>
+                <li><a href="../customer/shop.html" class="active">Shop</a></li>
+                <li><a href="../customer/customize.html">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+                
+                <div class="mobile-socials">
+                    <p>CONNECT WITH US</p>
+                    <div class="social-box">
+                        <i class='bx bxl-facebook'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-youtube'></i>
+                    </div>
+                </div>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class='bx bx-search'></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="#" class="login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+
+<main id="product-detail">
+        <div class="detail-container">
+            
+            <div class="product-gallery">
+                <div class="main-image-box">
+                    <img src="../assets/images/Magic Mug.jpg" id="current-img" alt="Product Image">
+                </div>
+                <div class="image-thumbs">
+                    <img src="../assets/images/Magic Mug.jpg" class="thumb active" onclick="changeImg(this.src, this)">
+                    <img src="../assets/images/Magic Mug With Picture.jpg" class="thumb" onclick="changeImg(this.src, this)">
+                </div>
+            </div>
+
+            <div class="product-selection">
+                <nav class="breadcrumb">
+                <a href="shop.html">Shop</a> / <a href="#">Magic Mugs</a>
+            </nav>
+
+                <h1 class="p-title">Glossy Magic Reveal Mug</h1>
+                
+                <div class="p-rating">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star-half'></i>
+                    </div>
+                    <span>(320+ Happy Customers)</span>
+                </div>
+
+                <div class="p-price"><strong>Kes 800</strong></div>
+
+                <p class="p-description">
+                    Experience the magic. This sleek black mug transforms to reveal your custom 
+                    design when filled with any hot beverage. Perfect for surprises and daily smiles.
+                </p>
+
+                <form class="p-form">
+                    <div class="form-section">
+                        <label>Select Size</label>
+                        <div class="size-options">
+                            <input type="radio" name="mug-size" id="size-11" checked>
+                            <label for="size-11">11 oz</label>
+
+                            <!-- <input type="radio" name="mug-size" id="size-15">
+                            <label for="size-15">15 oz</label> -->
+                        </div>
+                    </div>
+
+                    <div class="purchase-action-row">
+                        <div class="quantity-selector">
+                            <button type="button" class="qty-btn" onclick="this.parentNode.querySelector('input').stepDown()">
+                                <i class='bx bx-minus'></i>
+                            </button>
+                            <input type="number" value="1" min="1" id="order-qty" readonly>
+                            <button type="button" class="qty-btn" onclick="this.parentNode.querySelector('input').stepUp()">
+                                <i class='bx bx-plus'></i>
+                            </button>
+                        </div>
+                        
+                        <button type="submit" class="add-cart-btn-main">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                    <a href="customize.html" class="full-personalize-btn">
+                        <i class='bx bx-paint-roll'></i> Personalize Your Own Mug
+                    </a>
+                </form>
+
+                <div class="p-trust-badges">
+                    <div class="badge-item">
+                        <i class='bx bx-check-circle'></i>
+                        <span>Dishwasher Safe</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class='bx bx-time-five'></i>
+                        <span>24h Printing</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class='bx bx-package'></i>
+                        <span>Eco-Packaging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+    <footer id="main-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-about">
+            <h2 class="footer-logo">Mugify</h2>
+            <p>Committed to excellence, innovation, and delivering meaningful digital experiences worldwide.</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Privacy-Policy</a></li>
+                <li><a href="#">Terms-And-Conditions</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Mugify. All rights reserved.</p>
+    </div>
+</footer>
+</main>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

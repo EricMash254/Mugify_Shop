@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify | Shop</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify</span>
+            </div>
+
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class='bx bx-menu'></i>
+            </label>
+
+            <ul class="nav-links">
+                <label for="check" class="close-menu"><i class='bx bx-x'></i></label>
+                <li><a href="../index.html" >Home</a></li>
+                <li><a href="../customer/shop.html" class="active">Shop</a></li>
+                <li><a href="../customer/customize.html">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+                
+                <div class="mobile-socials">
+                    <p>CONNECT WITH US</p>
+                    <div class="social-box">
+                        <i class='bx bxl-facebook'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-youtube'></i>
+                    </div>
+                </div>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class='bx bx-search'></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="#" class="login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="shop-page">
+    <section class="shop-header">
+        <div class="shop-container">
+            <h1>Find Your Match</h1>
+            <p>Filter by Magic Mugs, Mason Jars, or Two-Tone styles.</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Styles</button>
+                <button class="filter-btn" data-filter="magic">Magic Mugs</button>
+                <button class="filter-btn" data-filter="mason">Mason Jars</button>
+                <button class="filter-btn" data-filter="two-tone">Two-Tone</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-grid-section">
+        <div class="shop-container">
+            <div class="product-grid">
+                <div class="product-card" data-category="two-tone">
+                    <div class="product-img">
+                        <span class="badge bestseller">Bestseller</span>
+                        <img src="../assets/images/two tone mug.jpg" alt="White Ceramic Mug with Color Inside">
+                    </div>
+                    <div class="product-info">
+                        <h3>White Ceramic Mug with Color Inside</h3>
+                        <div class="rating">
+                            <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                            <span>1073 reviews</span>
+                        </div>
+                        <div class="color-options">
+                            <span class="dot black"></span>
+                            <span class="dot blue"></span>
+                            <span class="dot green"></span>
+                            <span class="dot orange"></span>
+                        </div>
+                        <p class="size">11 oz - 15 oz</p>
+                        <p class="price">From <strong>Kes 550</strong></p>
+                        <button class="add-to-cart-btn">View Product</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="magic">
+                    <div class="product-img">
+                        <img src="../assets/images/Magic Mug.jpg" alt="Black Glossy Magic Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Black Glossy Magic Mug</h3>
+                        <div class="rating">
+                            <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bx-star'></i>
+                            <span>329 reviews</span>
+                        </div>
+                        <p class="size">11 oz - 15 oz</p>
+                        <p class="price">From <strong>Kes 800</strong></p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                </div>
+        </div>
+    </section>
+    <div class="divider">
+    <div class="line"></div>
+    <i class='bx bx-plus'></i>
+    <div class="line"></div>
+</div>
+    <section id="photo-custom-section">
+    <div class="custom-split-container">
+        <div class="custom-image-side">
+            <img src="../assets/images/Magic Mug With Picture.jpg" alt="Custom Photo Mug">
+        </div>
+
+        <div class="custom-text-side">
+            <div class="text-wrapper">
+                <h2>Use your favorite <br>photo.</h2>
+                <p>Turn your cherished memories into a daily companion. Whether it's a family portrait or a pet's goofy face, we make it look stunning on ceramic.</p>
+                
+                <div class="custom-features">
+                    <div class="f-item">
+                        <i class='bx bx-check-circle'></i>
+                        <span>High-Resolution Print</span>
+                    </div>
+                    <div class="f-item">
+                        <i class='bx bx-check-circle'></i>
+                        <span>Dishwasher Safe</span>
+                    </div>
+                </div>
+
+                <a href="design.php" class="custom-cta">Customize Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="faq-section">
+    <div class="faq-container">
+        <div class="faq-header">
+            <span>QUESTIONS?</span>
+            <h2>Frequently Asked</h2>
+        </div>
+
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>How does the Magic Mug work? <i class='bx bx-plus'></i></summary>
+                <div class="faq-answer">
+                    <p>Our Magic Mugs are coated with a special heat-sensitive pigment. When you pour in a hot liquid (like coffee or tea), the black coating becomes transparent, revealing your custom design underneath!</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>What is the delivery time for custom mugs? <i class='bx bx-plus'></i></summary>
+                <div class="faq-answer">
+                    <p>Standard printing takes 24-48 hours. Depending on your location, delivery typically takes 3-5 business days. You can also opt for pickup at our designated shop.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I wash my custom mug in a dishwasher? <i class='bx bx-plus'></i></summary>
+                <div class="faq-answer">
+                    <p>Yes! Our ceramic mugs and mason jars are dishwasher and microwave safe. However, to keep the "Magic" coating on magic mugs vibrant for years, we recommend hand-washing them.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How do I pay for my order? <i class='bx bx-plus'></i></summary>
+                <div class="faq-answer">
+                    <p>We accept M-Pesa payments via STK Push, Till Number, or Paybill. Once you've paid, simply enter the transaction code in the cart to verify your order instantly.</p>
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+<section id="features-bar">
+    <div class="features-container">
+        <div class="feature-item">
+            <div class="f-icon-box">
+                <i class='bx bx-rocket'></i>
+            </div>
+            <div class="f-text">
+                <h4>Fast Delivery</h4>
+                <p>Doorstep shipping or shop pickup available.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="f-icon-box">
+                <i class='bx bx-shield-quarter'></i>
+            </div>
+            <div class="f-text">
+                <h4>Shatter-Proof</h4>
+                <p>Secure packaging for every single mug.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="f-icon-box">
+                <i class='bx bx-refresh'></i>
+            </div>
+            <div class="f-text">
+                <h4>Easy Returns</h4>
+                <p>7-day return policy for any printing defects.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="f-icon-box">
+                <i class='bx bx-support'></i>
+            </div>
+            <div class="f-text">
+                <h4>24/7 Support</h4>
+                <p>Direct WhatsApp link for any design queries.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="bulk-orders">
+    <div class="bulk-container">
+        <div class="bulk-content">
+            <div class="bulk-badge">CORPORATE & EVENTS</div>
+            <h2>Ordering in Bulk?</h2>
+            <p>Whether it's for your office, a wedding, or a brand launch, we offer special tiered pricing and dedicated support for orders over 20 units.</p>
+            
+            <ul class="bulk-perks">
+                <li><i class='bx bx-check-double'></i> Custom logo placement</li>
+                <li><i class='bx bx-trending-down'></i> Significant volume discounts</li>
+                <li><i class='bx bx-package'></i> Individual doorstep delivery available</li>
+            </ul>
+
+            <div class="bulk-actions">
+                <a href="https://wa.me/yournumber" class="btn-whatsapp">
+                    <i class='bx bxl-whatsapp'></i> Chat via WhatsApp
+                </a>
+                <a href="#" class="btn-outline">Request Quote</a>
+            </div>
+        </div>
+
+        <div class="bulk-visual">
+            <div class="bulk-image-box">
+                <img src="../assets/images/corporate mug.jpg" alt="Bulk Order Mugs">
+                <div class="discount-tag">-15% OFF</div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer id="main-footer">
+    <div class="footer-container">
+        <div class="footer-col footer-about">
+            <h2 class="footer-logo">Mugify</h2>
+            <p>Committed to excellence, innovation, and delivering meaningful digital experiences worldwide.</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Privacy-Policy</a></li>
+                <li><a href="#">Terms-And-Conditions</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Mugify. All rights reserved.</p>
+    </div>
+</footer>
+</main>
+
+    
+
+
+</body>
+</html>

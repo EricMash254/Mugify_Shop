@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Manage Orders</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="admin_dashboard.html" class="nav-link"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="admin_orders.html" class="nav-link"><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="../admin/admin_designs.html" class="nav-link"><i class='bx bx-brush'></i> Designs</a>
+                <a href="../admin/admin_customers.html" class="nav-link active"><i class='bx bx-group'></i> Customers</a>
+                <a href="admin_templates.html" class="nav-link "><i class='bx bx-layout'></i> Templates</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+    <header class="page-header">
+        <div class="header-text">
+            <h1>Customer Directory</h1>
+            <p>Manage your growing community of Mugify creators.</p>
+        </div>
+        <div class="search-wrapper">
+            <i class='bx bx-search'></i>
+            <input type="text" placeholder="Search by name or email...">
+        </div>
+    </header>
+
+    <section class="order-section">
+        <div class="table-wrapper">
+            <table class="clean-table">
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Total Orders</th>
+                        <th>Joined Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Peter Kamau</strong></td>
+                        <td>peter.k@email.com</td>
+                        <td>+254 712 345 678</td>
+                        <td><span class="order-count-badge">12 Orders</span></td>
+                        <td>Oct 12, 2025</td>
+                        <td><span class="status-pill printing">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sarah Wanjiku</strong></td>
+                        <td>sarah.w@email.com</td>
+                        <td>+254 700 111 222</td>
+                        <td><span class="order-count-badge">3 Orders</span></td>
+                        <td>Jan 05, 2026</td>
+                        <td><span class="status-pill printing">Active</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+
+   <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

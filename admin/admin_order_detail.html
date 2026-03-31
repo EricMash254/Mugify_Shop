@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Order #MG-9021</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="admin_dashboard.html" class="nav-link"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="#" class="nav-link active"><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="#" class="nav-link"><i class='bx bx-brush'></i> Designs</a>
+                 <a href="#" class="nav-link"><i class='bx bx-group'></i> Customers</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+        <header class="detail-header">
+            <div class="header-back">
+                <a href="../admin/admin_orders.html" class="back-link"><i class='bx bx-arrow-back'></i> Back to Orders</a>
+                <h1>Order #MG-9021</h1>
+                <span class="status-pill printing">Printing in Progress</span>
+            </div>
+            <div class="header-actions">
+                <button class="btn-secondary">Print Invoice</button>
+                <button class="btn-primary">Mark as Shipped</button>
+            </div>
+        </header>
+
+        <div class="detail-grid">
+            <div class="detail-main">
+                <div class="admin-card">
+                    <div class="card-title">Customer's Design</div>
+                    <div class="design-preview-container">
+                        <img src="../assets/images/customer-upload-example.jpg" alt="Design to Print">
+                        <div class="design-meta">
+                            <p><strong>File Name:</strong> family_photo_highres.png</p>
+                            <p><strong>Mug Type:</strong> Magic Reveal (11oz)</p>
+                            <a href="#" class="btn-download"><i class='bx bx-download'></i> Download Full Res</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-card">
+                    <div class="card-title">Order Items</div>
+                    <div class="item-row">
+                        <img src="../assets/images/magic-mug-preview.jpg" alt="">
+                        <div class="item-info">
+                            <h4>Glossy Magic Reveal Mug</h4>
+                            <p>QTY: 1 • Price: KES 2,450</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="detail-sidebar">
+                <div class="admin-card">
+                    <div class="card-title">Customer Info</div>
+                    <div class="customer-info">
+                        <strong>Peter Kamau</strong>
+                        <p><i class='bx bx-envelope'></i> peter.k@email.com</p>
+                        <p><i class='bx bx-phone'></i> +254 712 345 678</p>
+                    </div>
+                </div>
+
+                <div class="admin-card">
+                    <div class="card-title">Fulfillment</div>
+                    <div class="shipping-info">
+                        <p><strong>Method:</strong> Delivery</p>
+                        <p><strong>Address:</strong> Shelter Link Apartments, Block B, Nairobi</p>
+                        <p class="delivery-note">"Leave at the security desk if I'm not around."</p>
+                    </div>
+                </div>
+
+                <div class="admin-card highlight-card">
+                    <div class="card-title">Payment Verification</div>
+                    <div class="payment-info">
+                        <p><strong>M-Pesa Code:</strong> <code class="mpesa-verify">RCL9128XJ</code></p>
+                        <p><strong>Amount:</strong> KES 2,450.00</p>
+                        <div class="verified-tag"><i class='bx bxs-check-shield'></i> Payment Verified</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>

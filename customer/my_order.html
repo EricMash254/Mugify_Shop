@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify | Orders</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <main id="my-orders-page">
+    <div class="orders-container">
+        <div class="orders-header">
+            <h1>My Orders</h1>
+            <p>View your past designs and track current production.</p>
+        </div>
+
+        <div class="orders-list">
+            <div class="order-card">
+                <div class="order-id-row">
+                    <div class="id-info">
+                        <span class="small-label">ORDER ID</span>
+                        <h3>#MG-2026-8842</h3>
+                    </div>
+                    <div class="status-badge printing">
+                        <i class='bx bx-sync bx-spin'></i> Printing Now
+                    </div>
+                </div>
+
+                <div class="order-body">
+                    <div class="order-product">
+                        <div class="item-img">
+                            <img src="../assets/images/magic-mug.jpg" alt="Magic Mug">
+                        </div>
+                        <div class="item-text">
+                            <h4>Glossy Magic Reveal</h4>
+                            <p>Size: 11 oz | Qty: 1</p>
+                        </div>
+                    </div>
+                    <div class="order-total-box">
+                        <span class="small-label">TOTAL PAID</span>
+                        <p class="price-val">KES 2,450.00</p>
+                    </div>
+                </div>
+
+                <div class="order-footer">
+                    <div class="order-date">Placed on: <strong>March 12, 2026</strong></div>
+                    <div class="order-actions">
+                        <a href="order_details.php?id=8842" class="btn-sm secondary">Track Order</a>
+                        <a href="https://wa.me/yournumber" class="btn-sm help"><i class='bx bxl-whatsapp'></i> Help</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-id-row">
+                    <div class="id-info">
+                        <span class="small-label">ORDER ID</span>
+                        <h3>#MG-2026-7710</h3>
+                    </div>
+                    <div class="status-badge delivered">
+                        <i class='bx bx-check-circle'></i> Delivered
+                    </div>
+                </div>
+
+                <div class="order-body">
+                    <div class="order-product">
+                        <div class="item-img">
+                            <img src="../assets/images/two-tone.jpg" alt="Mug">
+                        </div>
+                        <div class="item-text">
+                            <h4>Two-Tone Classic</h4>
+                            <p>Size: 15 oz | Qty: 2</p>
+                        </div>
+                    </div>
+                    <div class="order-total-box">
+                        <span class="small-label">TOTAL PAID</span>
+                        <p class="price-val">KES 3,200.00</p>
+                    </div>
+                </div>
+
+                <div class="order-footer">
+                    <div class="order-date">Placed on: <strong>Feb 20, 2026</strong></div>
+                    <div class="order-actions">
+                        <a href="customize.php?reorder=7710" class="btn-sm primary"><i class='bx bx-refresh'></i> Reorder</a>
+                        <a href="#" class="btn-sm secondary">View Receipt</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Manage Orders</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="admin_dashboard.html" class="nav-link"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="admin_orders.html" class="nav-link active"><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="admin_designs.html" class="nav-link"><i class='bx bx-brush'></i> Designs</a>
+                <a href="admin_customers.html" class="nav-link"><i class='bx bx-group'></i> Customers</a>
+                <a href="admin_templates.html" class="nav-link "><i class='bx bx-layout'></i> Templates</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+        <header class="page-header">
+            <div class="header-text">
+                <h1>All Orders</h1>
+                <p>Manage and track all customer purchases.</p>
+            </div>
+            <div class="header-tools">
+                <div class="search-wrapper">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search Order ID or M-Pesa Code...">
+                </div>
+            </div>
+        </header>
+
+        <div class="order-filters">
+            <button class="filter-tab active">All Orders</button>
+            <button class="filter-tab">Pending Payment</button>
+            <button class="filter-tab">Printing</button>
+            <button class="filter-tab">Shipped</button>
+            <button class="filter-tab">Completed</button>
+        </div>
+
+        <section class="order-section">
+            <div class="table-wrapper">
+                <table class="clean-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Items</th>
+                            <th>M-Pesa Code</th>
+                            <th>Total Amount</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>#MG-9021</strong></td>
+                            <td>
+                                <div class="cust-info">
+                                    <strong>Peter Kamau</strong>
+                                    <span>Nairobi</span>
+                                </div>
+                            </td>
+                            <td>1x Magic Mug</td>
+                            <td><code class="code-box">RCL9128XJ</code></td>
+                            <td>KES 2,450</td>
+                            <td><span class="status-pill printing">Printing</span></td>
+                            <td>
+                                <a href="admin_order_detail.html" class="action-btn-icon" title="View Details">
+                                    <i class='bx bx-show'></i>
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>#MG-9022</strong></td>
+                            <td>
+                                <div class="cust-info">
+                                    <strong>Sarah Wanjiku</strong>
+                                    <span>Mombasa</span>
+                                </div>
+                            </td>
+                            <td>2x Mason Jar</td>
+                            <td><code class="code-box">RCM0012LK</code></td>
+                            <td>KES 3,600</td>
+                            <td><span class="status-pill pending">Pending Payment</span></td>
+                            <td>
+                                <a href="admin_order_detail.html" class="action-btn-icon">
+                                    <i class='bx bx-show'></i>
+                                </a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify Admin | Simple & Clean</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body class="admin-body">
+
+    <button class="admin-menu-btn" onclick="toggleSidebar()">
+        <i class='bx bx-menu'></i>
+    </button>
+
+    <aside class="simple-sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="admin-brand">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify Admin</span>
+            </div>
+            <nav class="admin-nav">
+                <a href="../admin/admin_dashboard.html" class="nav-link active"><i class='bx bx-grid-alt'></i> Dashboard</a>
+                <a href="../admin/admin_orders.html" class="nav-link"><i class='bx bx-shopping-bag'></i> Orders</a>
+                <a href="../admin/admin_designs.html" class="nav-link"><i class='bx bx-brush'></i> Designs</a>
+                <a href="../admin/admin_customers.html" class="nav-link"><i class='bx bx-group'></i> Customers</a>
+                <a href="admin_templates.html" class="nav-link "><i class='bx bx-layout'></i> Templates</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link logout"><i class='bx bx-log-out'></i> Logout</a>
+        </div>
+    </aside>
+
+    <main class="admin-content">
+        <header class="top-bar">
+            <div class="welcome-msg">
+                <h1>Dashboard</h1>
+                <p>Welcome back, Admin.</p>
+            </div>
+            <div class="user-chip">
+                <img src="../assets/images/admin-avatar.jpg" alt="">
+                <i class='bx bx-chevron-down'></i>
+            </div>
+        </header>
+
+        <div class="simple-stats">
+            <div class="stat-item">
+                <span class="stat-label">Monthly Sales</span>
+                <h2 class="stat-value">KES 142,000</h2>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Pending Orders</span>
+                <h2 class="stat-value">14</h2>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Completed</span>
+                <h2 class="stat-value">482</h2>
+            </div>
+        </div>
+
+        <section class="order-section">
+            <div class="section-header">
+                <h2>Recent Orders</h2>
+                <button class="btn-text">See All &rarr;</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="clean-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>M-Pesa Code</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>#MG-9021</strong></td>
+                            <td><code class="code-box">RCL902XJ</code></td>
+                            <td>KES 2,450</td>
+                            <td><span class="status-pill printing">Printing</span></td>
+                            <td><a href="#" class="action-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>#MG-9020</strong></td>
+                            <td><code class="code-box">RCK1122LK</code></td>
+                            <td>KES 1,800</td>
+                            <td><span class="status-pill pending">Pending</span></td>
+                            <td><a href="#" class="action-link">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

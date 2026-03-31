@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugify | Studio</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class='bx bx-bowl-hot'></i> <span>Mugify</span>
+            </div>
+
+            <input type="checkbox" id="check">
+            <label for="check" class="checkbtn">
+                <i class='bx bx-menu'></i>
+            </label>
+
+            <ul class="nav-links">
+                <label for="check" class="close-menu"><i class='bx bx-x'></i></label>
+                <li><a href="../index.html" >Home</a></li>
+                <li><a href="../customer/shop.html" >Shop</a></li>
+                <li><a href="../customer/customize.html" >Customize</a></li>
+                <li><a href="../customer/studio.html" class="active">Studio</a></li>
+                <li><a href="#">Contact</a></li>
+                
+                <div class="mobile-socials">
+                    <p>CONNECT WITH US</p>
+                    <div class="social-box">
+                        <i class='bx bxl-facebook'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-youtube'></i>
+                    </div>
+                </div>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="nav-icon"><i class='bx bx-search'></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge">0</span>
+                </a>
+                <a href="#" class="login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+<main id="mug-studio">
+    <div class="studio-container">
+        
+        <aside class="design-panel">
+            <div class="panel-header">
+                <h3>Glossy Magic Reveal Mug</h3>
+                <p>#MG-MAGIC001</p>
+            </div>
+
+            <div class="design-tabs">
+                <button class="tab-btn active"><i class='bx bx-cloud-upload'></i> Upload</button>
+                <button class="tab-btn"><i class='bx bx-text'></i> Text</button>
+                <button class="tab-btn"><i class='bx bx-layout'></i> Templates</button>
+            </div>
+
+            <div class="control-area">
+                <div class="control-state active" id="upload-state">
+                    <div class="upload-dropzone">
+                        <i class='bx bx-upload'></i>
+                        <p>Click to upload or drag & drop</p>
+                        <small>JPG, PNG up to 10MB</small>
+                        <button class="btn-sm secondary">Browse Files</button>
+                    </div>
+
+                    <div class="studio-settings">
+                        <label>Select Size</label>
+                        <div class="size-selector">
+                            <input type="radio" id="11oz" name="size" checked><label for="11oz">11 oz</label>
+                            <input type="radio" id="15oz" name="size"><label for="15oz">15 oz</label>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+
+            <footer class="panel-footer">
+                <div class="price-box">
+                    <span>Total Price</span>
+                    <h2>KES 2,450.00</h2>
+                </div>
+                <button class="add-to-cart-btn" onclick="handlePurchaseFlow()">Add to Cart</button>
+            </footer>
+        </aside>
+
+        <section class="mockup-area">
+            <div class="view-toggles">
+                <button class="view-btn active">3D View</button>
+                <button class="view-btn">Flat View</button>
+            </div>
+            
+            <div class="mug-canvas-container">
+                <img src="../assets/images/white-mug.png" alt="Mug Preview" class="mug-mockup-img">
+            </div>
+            
+            <div class="studio-badges">
+                <div class="studio-badge"><i class='bx bx-check-shield'></i> Dishwasher Safe</div>
+                <div class="studio-badge"><i class='bx bx-time-five'></i> 24h Printing</div>
+            </div>
+        </section>
+    </div>
+</main>
+
+
+
+    
+    <footer id="main-footer">
+     <div class="footer-container">
+        <div class="footer-col footer-about">
+            <h2 class="footer-logo">Mugify</h2>
+            <p>Committed to excellence, innovation, and delivering meaningful digital experiences worldwide.</p>
+            <div class="footer-socials">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">Customize</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="#">Privacy-Policy</a></li>
+                <li><a href="#">Terms-And-Conditions</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Mugify. All rights reserved.</p>
+    </div>
+</footer>
+</main>
+</body>
+</html>
